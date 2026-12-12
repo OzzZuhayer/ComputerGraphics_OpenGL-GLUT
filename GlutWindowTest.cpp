@@ -20,7 +20,7 @@ void display()
     glPointSize(5.0); // Works as magnification
     glColor3f(0.0,0.0,0.0);
 
-     glFlush(); // Render now
+    glFlush(); // Render now
 }
 
 /* Main function: GLUT runs as a console application starting at main() */
