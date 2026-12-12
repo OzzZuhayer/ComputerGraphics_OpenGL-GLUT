@@ -150,7 +150,7 @@ void display()
     glLineWidth(1.0f);
     glColor3ub(255, 255, 255);
 
-    // 4th Quadrant - Flag of Isr@el
+    // 4th Quadrant - Flag of isr@el
 
     // base of the flag
     glBegin(GL_QUADS);

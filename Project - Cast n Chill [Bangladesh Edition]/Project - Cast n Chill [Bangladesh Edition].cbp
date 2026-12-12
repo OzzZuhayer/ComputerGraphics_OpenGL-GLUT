@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Project - Cast n Chill [Bangladesh Edition]" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Project - Cast n Chill [Bangladesh Edition]" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="C:/msys64/mingw64/bin" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Project - Cast n Chill [Bangladesh Edition]" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="C:/msys64/mingw64/bin" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="C:/msys64/mingw64/include" />
+		</Compiler>
+		<Linker>
+			<Add library="freeglut" />
+			<Add library="opengl32" />
+			<Add library="glu32" />
+			<Add library="winmm" />
+			<Add library="gdi32" />
+			<Add directory="C:/msys64/mingw64/lib" />
+		</Linker>
+		<Unit filename="Animator.cpp" />
+		<Unit filename="Animator.h" />
+		<Unit filename="Boat.cpp" />
+		<Unit filename="Boat.h" />
+		<Unit filename="Cover.cpp" />
+		<Unit filename="Cover.h" />
+		<Unit filename="DrawUtils.cpp" />
+		<Unit filename="DrawUtils.h" />
+		<Unit filename="EnvCB.cpp" />
+		<Unit filename="EnvKL.cpp" />
+		<Unit filename="EnvTH.cpp" />
+		<Unit filename="Env_SB.cpp" />
+		<Unit filename="Environment.h" />
+		<Unit filename="Fish.cpp" />
+		<Unit filename="Fish.h" />
+		<Unit filename="FishManager.cpp" />
+		<Unit filename="FishManager.h" />
+		<Unit filename="Global.h" />
+		<Unit filename="Hook.cpp" />
+		<Unit filename="Hook.h" />
+		<Unit filename="Instruction.h" />
+		<Unit filename="Instructions.cpp" />
+		<Unit filename="LocationPicker.cpp" />
+		<Unit filename="LocationPicker.h" />
+		<Unit filename="Menu.cpp" />
+		<Unit filename="Menu.h" />
+		<Unit filename="ScoreManager.cpp" />
+		<Unit filename="ScoreManager.h" />
+		<Unit filename="WindowManager.cpp" />
+		<Unit filename="WindowManager.h" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
